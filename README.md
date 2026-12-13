@@ -17,3 +17,7 @@ Python
 
 ## Course
 CS181L - Application of ICT
+## Remote Update
+
+This section was added directly
+through the GitHub website.
