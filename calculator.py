@@ -25,3 +25,5 @@ elif percentage >= 50:
     print("Grade: D")
 else:
     print("Grade: Fail")
+    print("Project successfully synchronized with GitHub.")
+    
